@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gowtham V – XR developer for industrial training</title>
+<meta name="description" content="Gowtham V builds the pipeline that turns industrial 3D models into VR training: CAD import, asset optimization, XR interaction and AI-assisted assessment in Unity.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+<a class="skip" href="#work">Skip to work</a>
+
+<header class="top">
+  <a class="mark" href="#" aria-label="Gowtham V, back to top">
+    <svg viewBox="0 0 680 680" aria-hidden="true"><path d="M60 190 165 490h70l105-300h-70l-70 200-70-200Z"/><path d="M620 190H380v300h240V310H490v60h60v50H450V260h170Z"/></svg>
+    Gowtham V
+  </a>
+  <nav aria-label="Sections">
+    <a href="#work">Work</a>
+    <a href="#more">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#record">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <h1 id="hero-title">I turn industrial 3D models into VR training.</h1>
+    <p class="lede">XR developer working in Unity 6. I build the whole path: bring in a CAD export, clean and optimize it, make every part grabbable, then teach and assess the trainee with an AI tutor that only answers from approved sources.</p>
+    <div class="actions">
+      <a class="btn btn-solid" href="#work">See the work</a>
+      <a class="btn btn-line" href="mailto:v.gowtham180099@gmail.com">Email me</a>
+    </div>
+    <p class="where">Based in Coimbatore, India. Open to XR, Unity and technical-artist roles, full time or freelance.</p>
+  </div>
+
+  <figure class="drawing">
+    <svg class="valve is-exploded" id="valve" viewBox="0 0 640 600" role="img" aria-labelledby="valve-title valve-desc">
+      <title id="valve-title">Exploded view of a flanged gate valve</title>
+      <desc id="valve-desc">A valve drawn in parts, labelled with the four steps of the pipeline: import the CAD model, prepare it, make the parts interactive, and train and assess.</desc>
+      <defs>
+        <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <line x1="0" y1="0" x2="0" y2="9" class="hatch-line"/>
+        </pattern>
+      </defs>
+
+      <line class="centre" x1="230" y1="10" x2="230" y2="590"/>
+
+      <g class="part" style="--dy:0px">
+        <rect class="solid" x="30" y="455" width="30" height="90"/>
+        <rect class="solid" x="370" y="455" width="30" height="90"/>
+        <rect class="solid" x="60" y="478" width="85" height="44"/>
+        <rect class="solid" x="315" y="478" width="55" height="44"/>
+        <ellipse class="cut" cx="230" cy="500" rx="95" ry="60"/>
+        <rect class="solid" x="175" y="432" width="110" height="14"/>
+        <g class="callout">
+          <line class="leader" x1="300" y1="540" x2="452" y2="562"/>
+          <circle class="balloon" cx="470" cy="562" r="17"/>
+          <text class="balloon-n" x="470" y="568">1</text>
+          <text class="callout-t" x="496" y="558">Import</text>
+          <text class="callout-s" x="496" y="582">FBX, OBJ, GLB, CAD</text>
+        </g>
+      </g>
+
+      <g class="part" style="--dy:30px">
+        <rect class="solid" x="188" y="380" width="6" height="50"/>
+        <rect class="solid" x="206" y="380" width="6" height="50"/>
+        <rect class="solid" x="248" y="380" width="6" height="50"/>
+        <rect class="solid" x="266" y="380" width="6" height="50"/>
+      </g>
+
+      <g class="part" style="--dy:66px">
+        <rect class="solid gasket" x="175" y="360" width="110" height="6"/>
+        <g class="callout">
+          <line class="leader" x1="285" y1="363" x2="452" y2="400"/>
+          <circle class="balloon" cx="470" cy="400" r="17"/>
+          <text class="balloon-n" x="470" y="406">2</text>
+          <text class="callout-t" x="496" y="396">Prepare</text>
+          <text class="callout-s" x="496" y="420">Repair, reduce, LODs</text>
+        </g>
+      </g>
+
+      <g class="part" style="--dy:100px">
+        <path class="solid" d="M208 262h44l16 54h-76Z"/>
+        <rect class="solid" x="175" y="316" width="110" height="10"/>
+        <g class="callout">
+          <line class="leader" x1="262" y1="290" x2="452" y2="262"/>
+          <circle class="balloon" cx="470" cy="262" r="17"/>
+          <text class="balloon-n" x="470" y="268">3</text>
+          <text class="callout-t" x="496" y="258">Interact</text>
+          <text class="callout-s" x="496" y="282">Grab, explode, snap</text>
+        </g>
+      </g>
+
+      <g class="part" style="--dy:240px">
+        <rect class="solid" x="225" y="90" width="10" height="150"/>
+      </g>
+
+      <g class="part" style="--dy:286px">
+        <ellipse class="solid" cx="230" cy="50" rx="80" ry="16"/>
+        <ellipse class="void" cx="230" cy="50" rx="62" ry="10"/>
+        <line class="spoke" x1="168" y1="50" x2="292" y2="50"/>
+        <rect class="solid" x="218" y="42" width="24" height="16" rx="3"/>
+        <g class="callout">
+          <line class="leader" x1="310" y1="50" x2="452" y2="110"/>
+          <circle class="balloon" cx="470" cy="110" r="17"/>
+          <text class="balloon-n" x="470" y="116">4</text>
+          <text class="callout-t" x="496" y="106">Train</text>
+          <text class="callout-s" x="496" y="130">Learn, practise, assess</text>
+        </g>
+      </g>
+    </svg>
+    <figcaption>
+      <button class="toggle" id="valveToggle" type="button" aria-controls="valve" aria-pressed="false">Assemble</button>
+      <span>The four steps every model goes through, from file to trained technician.</span>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- FEATURED WORK -->
+<section class="work" id="work" aria-labelledby="work-title">
+  <h2 id="work-title" class="section-title">Selected work</h2>
+
+  <article class="feature">
+    <div class="feature-head">
+      <span class="status s-dev">In testing</span>
+      <h3>XR Friend</h3>
+      <p class="kind">AI-assisted VR training for industrial assemblies</p>
+    </div>
+    <div class="feature-body">
+      <p>An author uploads a bill of materials and source documents to a web portal. An LLM drafts the training module, a subject expert reviews it, and it is published as a fixed version. The Unity runtime downloads that version and runs it in VR or on desktop, inside a modelled workshop.</p>
+      <p>The trainee moves through four stages: <strong>Explore</strong> the product part by part, <strong>Learn</strong> it in chapters, <strong>Practise</strong> unscored (teardown, part-ID drill, kitting, find the error) and <strong>Assess</strong> with a guided practical or a closed-book exam. A virtual trainer answers questions about any part, and says so when the approved sources don't cover it.</p>
+      <dl class="facts">
+        <div><dt>Tested on</dt><dd>A real 2-inch class 150 valve; 37 BOM components matched to the CAD model</dd></div>
+        <div><dt>Progress</dt><dd>Sent as events that survive a dropped connection</dd></div>
+        <div><dt>Built with</dt><dd>Unity 6.3, URP, XR Interaction Toolkit 3.3, OpenXR, XR Hands, FastAPI, Angular</dd></div>
+      </dl>
+    </div>
+  </article>
+
+  <article class="feature">
+    <div class="feature-head">
+      <span class="status s-dev">Version 0.9.3</span>
+      <h3>FORMIQ 3D Asset Studio</h3>
+      <p class="kind">A Unity Editor package that gets 3D models ready for real time</p>
+    </div>
+    <div class="feature-body">
+      <p>One window inside the editor to import, check, repair, reduce, add LODs, fix UVs and materials, and export FBX, OBJ, GLB or glTF. Every step previews before it changes anything, and the source file is never touched. Saved pipelines (Flow) run the same steps over a whole folder.</p>
+      <figure class="shot">
+        <img src="assets/formiq-optimize.png" width="1917" height="1078" loading="lazy" alt="FORMIQ Optimize panel: a valve part reduced from 2,070 to 724 triangles, with before and after wireframes side by side.">
+        <figcaption>One valve part: 2,070 triangles down to 724, mesh memory down 87%, largest shape change under 1% of its size.</figcaption>
+      </figure>
+      <dl class="facts">
+        <div><dt>Modules</dt><dd>Import, Scene Explorer, Asset Health, Optimize, LOD, Geometry, UV Tools, Materials, Export, Flow</dd></div>
+        <div><dt>Built with</dt><dd>Unity 6000.3, C#, glTFast</dd></div>
+      </dl>
+    </div>
+  </article>
+
+  <article class="feature">
+    <div class="feature-head">
+      <span class="status s-done">Submitted</span>
+      <h3>The Guarantor</h3>
+      <p class="kind">A short narrative game about signing for someone else's loan</p>
+    </div>
+    <div class="feature-body">
+      <p>A 25 to 35 minute first-person drama made for Zoud GameLab 2026's "Make FinLit Fun" brief. The player reads real-looking contracts, works out who owes what on a liability board, and chooses how to respond. Understanding the money unlocks the better of three endings.</p>
+      <dl class="facts">
+        <div><dt>Studio</dt><dd>Fymen Interactives</dd></div>
+        <div><dt>Built with</dt><dd>Unity 6 URP, Windows PC; play-tested for length and clarity</dd></div>
+      </dl>
+    </div>
+  </article>
+</section>
+
+<!-- MORE PROJECTS -->
+<section class="more" id="more" aria-labelledby="more-title">
+  <h2 id="more-title" class="section-title">More projects</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th scope="col">Project</th><th scope="col">What it does</th><th scope="col">Stack</th><th scope="col">Status</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">VR CAD assembly training</th><td>Brings CAD assemblies into VR with generated colliders, exploded views and snap-to-fit assembly.</td><td>Unity, Pixyz, XRI</td><td><span class="status s-done">Prototype</span></td></tr>
+        <tr><th scope="row">AIVA admission assistant</th><td>A 3D avatar that answers prospective students by voice at Sri Eshwar College.</td><td>Unity, NLP, voice</td><td><span class="status s-done">Deployed</span></td></tr>
+        <tr><th scope="row">Convai VR guide</th><td>A talking character inside a VR scene that answers questions in natural language.</td><td>Unity, Convai</td><td><span class="status s-done">Built</span></td></tr>
+        <tr><th scope="row">AR indoor navigation</th><td>Finds your position from a QR code and draws the shortest route indoors.</td><td>AR Foundation, NavMesh, A*</td><td><span class="status s-res">Research paper</span></td></tr>
+        <tr><th scope="row">Liver surgery planner</th><td>Rebuilds a patient's liver in 3D from CT or MRI so surgeons can plan in context.</td><td>Segmentation, Unity</td><td><span class="status s-res">Early research</span></td></tr>
+        <tr><th scope="row">VR escape room</th><td>Puzzle rooms with spatial triggers. First prize at the Sri Eshwar hackathon.</td><td>Unity, XRI</td><td><span class="status s-done">Built</span></td></tr>
+        <tr><th scope="row">Multiplayer kitchen</th><td>Co-op cooking with synced physics over the network.</td><td>Netcode, Relay</td><td><span class="status s-done">Built</span></td></tr>
+        <tr><th scope="row">VR house walkthrough</th><td>An architectural VR tour for client presentations.</td><td>Unreal Engine 5</td><td><span class="status s-done">Delivered</span></td></tr>
+        <tr><th scope="row">Next Autism</th><td>An AR learning app with object scanning, a voice assistant and rewards.</td><td>AR Foundation, ML Kit</td><td><span class="status s-done">Built</span></td></tr>
+        <tr><th scope="row">Cinder Creek</th><td>A first-person survival mystery. I lead the design; greybox prototype next.</td><td>Unity 6 URP</td><td><span class="status s-con">Pre-production</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills" aria-labelledby="skills-title">
+  <h2 id="skills-title" class="section-title">What I work with</h2>
+  <div class="skill-cols">
+    <div>
+      <h3>XR and Unity</h3>
+      <ul>
+        <li>Unity 6, C#, URP</li>
+        <li>XR Interaction Toolkit, OpenXR, XR Hands</li>
+        <li>AR Foundation</li>
+        <li>Input System, physics, UI Toolkit</li>
+        <li>Unreal Engine 5, Blueprints</li>
+      </ul>
+    </div>
+    <div>
+      <h3>3D pipeline</h3>
+      <ul>
+        <li>CAD and BOM import, Pixyz</li>
+        <li>Mesh reduction, LODs, UVs</li>
+        <li>Shader Graph, lighting</li>
+        <li>Blender, Substance Painter</li>
+        <li>Unity Profiler, draw-call and memory budgets</li>
+      </ul>
+    </div>
+    <div>
+      <h3>AI in 3D</h3>
+      <ul>
+        <li>LLM-drafted training content</li>
+        <li>Grounded part Q&amp;A</li>
+        <li>Convai voice characters</li>
+        <li>Gemini API and vision</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Networking and web</h3>
+      <ul>
+        <li>Netcode for GameObjects, Relay</li>
+        <li>FastAPI, Node.js, Express</li>
+        <li>React, Angular, Three.js</li>
+        <li>MongoDB, MySQL, Firebase</li>
+        <li>Git</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- RECORD -->
+<section class="record" id="record" aria-labelledby="record-title">
+  <h2 id="record-title" class="section-title">Experience and awards</h2>
+  <div class="record-cols">
+    <div>
+      <h3>Experience</h3>
+      <ul class="entries">
+        <li><strong>VR developer intern</strong>, Viruzverse<span>Built immersive environments and interaction for VR apps.</span></li>
+        <li><strong>Game developer</strong>, Stellar Minds<span>One month implementing, debugging and optimizing gameplay systems.</span></li>
+        <li><strong>Workshop resource person</strong>, AVP College<span>Taught a hands-on AR/VR and game development workshop.</span></li>
+        <li><strong>Freelance XR developer</strong><span>Architectural VR walkthroughs and web projects for clients.</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Awards</h3>
+      <ul class="entries">
+        <li><strong>1st prize</strong>, VR hackathon, Sri Eshwar College, 2025<span>VR escape room in Unity.</span></li>
+        <li><strong>2nd prize</strong>, CSI Game Jam, 2026<span>Arcade jet game in Unity.</span></li>
+        <li><strong>2nd prize</strong>, game hackathon, Sri Eshwar College, 2024<span>Third-person shooter in Unreal Engine.</span></li>
+        <li><strong>2nd runner-up</strong>, Ramakrishna College of Engineering<span>Problem-solving prototype.</span></li>
+        <li><strong>3rd runner-up</strong>, Yar Tech Services, 2025<span>Multiplayer kitchen simulation.</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Education and certificates</h3>
+      <ul class="entries">
+        <li><strong>B.E. Electronics and Communication</strong>, Sri Eshwar College of Engineering<span>2023 to 2027. CGPA 7.52.</span></li>
+        <li><strong>Unity Certified Game Developer</strong><span>Pearson VUE, 2025.</span></li>
+        <li><strong>Unity Learn</strong><span>Essentials, Junior Developer, AR/VR Foundation.</span></li>
+        <li><strong>Cisco CCNA</strong><span>Introduction to Networks; Switching, Routing and Wireless; Enterprise Networking, 2026.</span></li>
+        <li><strong>Other</strong><span>Data Structures (Udemy), Advanced Diploma in Python (CSC).</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <h2 id="contact-title">Have a machine people need to learn? Let's put it in VR.</h2>
+  <a class="email" href="mailto:v.gowtham180099@gmail.com">v.gowtham180099@gmail.com</a>
+  <ul class="links">
+    <li><a href="tel:+919865050840">+91 98650 50840</a></li>
+    <li><a href="https://www.linkedin.com/in/gowtham-v-b84945374/" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="https://github.com/vgowtham2005" target="_blank" rel="noopener">GitHub</a></li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="foot">
+  <span>Gowtham V, XR developer, Coimbatore</span>
+  <span>&copy; 2026</span>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
